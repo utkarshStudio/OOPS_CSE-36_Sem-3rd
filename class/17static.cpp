@@ -27,5 +27,6 @@ void Example :: display(){
 int Example :: a = 10;
 int main(){
     Example::display();
+
     return 0;
 }

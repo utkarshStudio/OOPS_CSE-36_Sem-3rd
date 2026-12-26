@@ -6,7 +6,7 @@ class Test;
 class Example{
     int a;
     public:
-        Example(int);..  
+        Example(int); 
         void displayA();
         void sum(Example, Test);
 };

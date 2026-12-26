@@ -1,35 +1,41 @@
-#include <iostream>
+```cpp
+#include<iostream>
 using namespace std;
 
-class BankAccount {
+class BankAccount
+{
     int initialAmt;
     int depositAmt;
-    int totalSum;
+    static int totalDeposit;
 
 public:
     void getdata(int, int);
     void total();
-    static int totalObj(BankAccount, BankAccount);
+    static int getTotal();
 };
 
-void BankAccount::getdata(int x, int y) {
-    initialAmt = x;
-    depositAmt = y;
+int BankAccount::totalDeposit=0;
+
+void BankAccount::getdata(int x, int y)
+{
+    initialAmt=x;
+    depositAmt=y;
+    totalDeposit+=y;
 }
 
-void BankAccount::total() {
-    cout << "Total Amount in one Object - ";
-    cout << initialAmt + depositAmt << endl;
+void BankAccount::total()
+{
+    cout<<"Total Amount in One Account = "
+        <<initialAmt+depositAmt<<endl;
 }
 
-int BankAccount::totalObj(BankAccount x, BankAccount y) {
-    int ans = x.initialAmt + x.depositAmt
-            + y.initialAmt + y.depositAmt;
-
-    return ans;
+int BankAccount::getTotal()
+{
+    return totalDeposit;
 }
 
-int main() {
+int main()
+{
     BankAccount A, B;
 
     A.getdata(1000, 5000);
@@ -38,8 +44,9 @@ int main() {
     A.total();
     B.total();
 
-    cout << "Total Amount in Bank = "
-         << BankAccount::totalObj(A, B);
+    cout<<"Total Deposits in Bank = "
+        <<BankAccount::getTotal();
 
     return 0;
 }
+```

@@ -23,6 +23,7 @@ int main(){
     Example::display();
     Example E1;
     E1.getn();
+    
     return 0;
 }
 

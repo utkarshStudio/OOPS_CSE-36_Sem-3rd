@@ -3,7 +3,7 @@
 using namespace std;
 void display(int size,...){
     int ans;
-    va_list list;
+    va_list(list);
     va_start(list,size);
     for(int i = 0; i < size ; i++){
         ans = va_arg(list,int);

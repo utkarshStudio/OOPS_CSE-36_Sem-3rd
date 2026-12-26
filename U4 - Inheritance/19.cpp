@@ -21,6 +21,7 @@ int main(){
 
     F.vehicle();
     S.vehicle();
+    S.Father::vehicle();
 
     return 0;
 }
